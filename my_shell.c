@@ -3,6 +3,22 @@
 #include <stdlib.h>
 */
 
+int core_loop();
+char* read_line();
+char** split_line(char* line);
+int execute(char** args);
+
+int main()
+{
+	int return_value = 1;
+
+	//Initialization settings (if any)
+
+	return_value = core_loop();
+
+	if (return_value) {return (0);}
+}
+
 int core_loop()
 {
 	char* line;
@@ -21,15 +37,4 @@ int core_loop()
 	}
 
 	return (0);
-}
-
-int main()
-{
-	int return_value = 1;
-
-	//Initialization settings (if any)
-
-	return_value = core_loop();
-
-	if (return_value) {return (0);}
 }
