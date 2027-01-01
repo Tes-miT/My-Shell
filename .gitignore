@@ -1,0 +1,32 @@
+# Compiled binaries and object files
+*.o
+*.out
+*.so
+*.a
+*.d
+*.dSYM/
+build/
+bin/
+obj/
+myshell
+mysh
+
+# Editor and IDE files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.code-workspace
+
+# Debug / core dumps / coverage
+core
+core.*
+vgcore.*
+*.gcda
+*.gcno
+*.gcov
+
+# Linux / macOS metadata
+.DS_Store
+Thumbs.db
